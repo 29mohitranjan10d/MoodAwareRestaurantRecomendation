@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Chennai Restaurant Finder</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:Poppins;
+background:linear-gradient(135deg,#667eea,#764ba2);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+width:350px;
+text-align:center;
+}
+
+select,button{
+width:100%;
+padding:12px;
+margin-top:12px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:#667eea;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#5563d1;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Chennai Restaurant Finder</h2>
+
+<form action="/recommend" method="post">
+
+<label>Area</label>
+
+<select name="area">
+
+<option>Mylapore</option>
+<option>Adyar</option>
+<option>T Nagar</option>
+<option>Alwarpet</option>
+<option>Kotturpuram</option>
+<option>Teynampet</option>
+<option>Neelankarai</option>
+
+</select>
+
+<label>Mood</label>
+
+<select name="mood">
+
+<option>calm</option>
+<option>relaxed</option>
+<option>hungry</option>
+
+</select>
+
+<button type="submit">Find Restaurant</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
